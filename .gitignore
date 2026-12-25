@@ -15168,34 +15168,3 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 .npm
-.yarn-integrity
-frontend/dist/
-frontend/build/
-frontend/.vite/
-.vite/
-
-# ============================================
-# IDE / Editor
-# ============================================
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# ============================================
-# Logs
-# ============================================
-*.log
-logs/
-backend/logs/
-
-# ============================================
-# Coverage / Testing
-# ============================================
-.coverage
-htmlcov/
-.pytest_cache/
-.tox/
